@@ -1,0 +1,12 @@
+# Maven
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Variáveis de ambiente locais
+.env
+
+.DS_Store
